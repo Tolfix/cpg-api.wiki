@@ -1,9 +1,11 @@
 # Routes
+## V1
 * [/v1]()
   * [/v1/admin]()
     * **POST** [/v1/admin/validate]()
     * **POST** [/v1/admin/auth]()
   * **POST** [/v1/contact]()
+## V2
 * [/v2]()
   * **GET** [/v2/categories]()
     * **GET** [/v2/categories/:uid]()
