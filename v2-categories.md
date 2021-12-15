@@ -74,4 +74,29 @@ CPG Categories
 "uid": "string"
 ```
 
-## **
+## **PATCH** - `/v2/categories/:id`
+### `:id` : The id of category.
+**Input**:
+```json
+{
+  "name": "string",
+  "description": "string",
+  "private": "boolean",
+  "images(?)": ["id"],
+}
+```
+
+## **PUT** - `/v2/categories/:id`
+### `:id` : The id of category.
+**Input**:
+```json
+{
+  "name": "string",
+  "description": "string",
+  "private": "boolean",
+  "images(?)": ["id"],
+}
+```
+
+## **DELETE** - `/v2/categories/:id`
+### `:id` : The id of category.
