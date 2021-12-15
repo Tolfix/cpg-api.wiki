@@ -1,9 +1,11 @@
 # Routes
 ## V1
 * [/v1]()
+### Admin
   * [/v1/admin]()
     * **POST** [/v1/admin/validate]()
     * **POST** [/v1/admin/auth]()
+### Contact
   * **POST** [/v1/contact]()
 ## V2
 * [/v2]()
