@@ -43,6 +43,7 @@
     * **PUT** [/v2/invoices/:uid]()
     * **DELETE** [/v2/invoices/:uid]()
   * **GET** [/v2/orders]()
+    * **POST** [/v2/orders/place]()
     * **GET** [/v2/orders/:uid]()
     * **POST** [/v2/orders]()
     * **PATCH** [/v2/orders/:uid]()
