@@ -37,6 +37,7 @@
     * **DELETE** [/v2/customers/:uid]()
   * **GET** [/v2/invoices]()
     * **GET** [/v2/invoices/:uid]()
+    * **GET** [/v2/invoices/:uid/pdf]()
     * **POST** [/v2/invoices]()
     * **PATCH** [/v2/invoices/:uid]()
     * **PUT** [/v2/invoices/:uid]()
