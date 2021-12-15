@@ -6,12 +6,14 @@ CPG Categories
 ## **GET** - `/v2/categories`
 **Returns**:
 ```json
-{
-  "name": "string",
-  "description": "string",
-  "private": "boolean",
-  "images(?)": ["id"],
-}
+[
+  {
+    "name": "string",
+    "description": "string",
+    "private": "boolean",
+    "images(?)": ["id"],
+  }
+]
 ```
 
 ## **POST** - `/v2/categories`
