@@ -9,14 +9,14 @@
   * **POST** [/v1/contact]()
 ## V2
 * [/v2]()
-### Categories
-  * **GET** [/v2/categories]()
-    * **GET** [/v2/categories/:uid]()
-    * **GET** [/v2/categories/:uid/products]()
-    * **POST** [/v2/categories]()
-    * **PATCH** [/v2/categories/:uid]()
-    * **PUT** [/v2/categories/:uid]()
-    * **DELETE** [/v2/categories/:uid]()
+### [Categories](https://github.com/Tolfix/CPG-API/wiki/v2-categories)
+  * **GET** [/v2/categories](https://github.com/Tolfix/CPG-API/wiki/v2-categories#get---v2categories)
+    * **GET** [/v2/categories/:uid](https://github.com/Tolfix/CPG-API/wiki/v2-categories#get---v2categoriesid)
+    * **GET** [/v2/categories/:uid/products](https://github.com/Tolfix/CPG-API/wiki/v2-categories#get---v2categoriesidproducts)
+    * **POST** [/v2/categories](https://github.com/Tolfix/CPG-API/wiki/v2-categories#post---v2categories)
+    * **PATCH** [/v2/categories/:uid](https://github.com/Tolfix/CPG-API/wiki/v2-categories#patch---v2categoriesid)
+    * **PUT** [/v2/categories/:uid](https://github.com/Tolfix/CPG-API/wiki/v2-categories#put---v2categoriesid)
+    * **DELETE** [/v2/categories/:uid](https://github.com/Tolfix/CPG-API/wiki/v2-categories#delete---v2categoriesid)
 ### Configurable Options
   * **GET** [/v2/configurable_options]()
     * **GET** [/v2/configurable_options/:uid]()
