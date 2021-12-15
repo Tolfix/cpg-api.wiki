@@ -7,6 +7,7 @@
   * **POST** [/v1/contact]()
 ## V2
 * [/v2]()
+### Categories
   * **GET** [/v2/categories]()
     * **GET** [/v2/categories/:uid]()
     * **GET** [/v2/categories/:uid/products]()
@@ -14,12 +15,14 @@
     * **PATCH** [/v2/categories/:uid]()
     * **PUT** [/v2/categories/:uid]()
     * **DELETE** [/v2/categories/:uid]()
+### Configurable Options
   * **GET** [/v2/configurable_options]()
     * **GET** [/v2/configurable_options/:uid]()
     * **POST** [/v2/configurable_options]()
     * **PATCH** [/v2/configurable_options/:uid]()
     * **PUT** [/v2/configurable_options/:uid]()
     * **DELETE** [/v2/configurable_options/:uid]()
+### Customers
   * **GET** [/v2/customers]()
     * **GET** [/v2/customers/my/profile]()
     * **GET** [/v2/customers/my/invoices]()
@@ -35,6 +38,7 @@
     * **PATCH** [/v2/customers/:uid]()
     * **PUT** [/v2/customers/:uid]()
     * **DELETE** [/v2/customers/:uid]()
+### Invoices
   * **GET** [/v2/invoices]()
     * **GET** [/v2/invoices/:uid]()
     * **GET** [/v2/invoices/:uid/pdf]()
@@ -42,6 +46,7 @@
     * **PATCH** [/v2/invoices/:uid]()
     * **PUT** [/v2/invoices/:uid]()
     * **DELETE** [/v2/invoices/:uid]()
+### Orders
   * **GET** [/v2/orders]()
     * **POST** [/v2/orders/place]()
     * **GET** [/v2/orders/:uid]()
@@ -49,12 +54,14 @@
     * **PATCH** [/v2/orders/:uid]()
     * **PUT** [/v2/orders/:uid]()
     * **DELETE** [/v2/orders/:uid]()
+### Products
   * **GET** [/v2/products]()
     * **GET** [/v2/products/:uid]()
     * **POST** [/v2/products]()
     * **PATCH** [/v2/products/:uid]()
     * **PUT** [/v2/products/:uid]()
     * **DELETE** [/v2/products/:uid]()
+### Transactions
   * **GET** [/v2/transactions]()
     * **GET** [/v2/transactions/:uid]()
     * **POST** [/v2/transactions]()
