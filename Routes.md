@@ -63,6 +63,14 @@
     * **PATCH** [/v2/products/:uid]()
     * **PUT** [/v2/products/:uid]()
     * **DELETE** [/v2/products/:uid]()
+### Promotion Codes
+  * **GET** [/v2/promotion_codes]()
+    * **GET** [/v2/promotion_codes/:uid]()
+    * **GET** [/v2/promotion_codes/:name/apply]()
+    * **POST** [/v2/promotion_codes]()
+    * **PATCH** [/v2/promotion_codes/:uid]()
+    * **PUT** [/v2/promotion_codes/:uid]()
+    * **DELETE** [/v2/promotion_codes/:uid]()
 ### Transactions
   * **GET** [/v2/transactions]()
     * **GET** [/v2/transactions/:uid]()
